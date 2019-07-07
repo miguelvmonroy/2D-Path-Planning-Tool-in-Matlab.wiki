@@ -81,3 +81,36 @@ Ese numero_deseado es controlado por el usuario, ya que puede tener la opción d
 calidad o una buena calidad en la ruta.
 
 ![](https://raw.githubusercontent.com/miguelvmonroy/trayectorias-en-mathlab/master/images/imagen20.PNG)
+
+![](https://raw.githubusercontent.com/miguelvmonroy/trayectorias-en-mathlab/master/images/imagen21.PNG)
+
+Aquí plantearemos la ecuación de la curvatura que sera la variable K.
+La Fórmula de la
+curvatura es ![](https://raw.githubusercontent.com/miguelvmonroy/trayectorias-en-mathlab/master/images/imagen22.PNG), de la cual obtenemos una **Kmax**, que es el valor máximo obtenido
+en la curvatura. Recordemos que la curvatura tiene la primer derivada y la segunda derivada de
+los las coordenadas (X,Y).
+La primer derivada es la aceleración y la segunda derivada es la velocidad;
+esos valores se verán reflejados en dx ( la derivada de x ) y ddx (la segunda derivada).
+
+![](https://raw.githubusercontent.com/miguelvmonroy/trayectorias-en-mathlab/master/images/imagen23.PNG)
+
+A continuación se presenta el Código 8 correspondiente a la primer derivada, la cual usaremos
+para calcular la aceleración.
+
+![](https://raw.githubusercontent.com/miguelvmonroy/trayectorias-en-mathlab/master/images/imagen24.PNG)
+
+En el Código 9 se ve la doble derivada, que es la velocidad obtenida del polinomio cubico de
+interpolación de Lagrange. Este dato nos va servir para usarlo en la Fórmula de la
+curvatura.
+
+![](https://raw.githubusercontent.com/miguelvmonroy/trayectorias-en-mathlab/master/images/imagen25.PNG)
+
+A continuación se presenta el código 10, que corresponde a la función de mi_interpolación.
+Este código trata de como generar una gráfica con varios vectores, (estos vectores serán X,Y) y
+estaremos ingresando datos a un ciclo **for**, el cual tendrá un polinomio cubico con una interpolación
+polinómica de Lagrange. Esta sección hace interesante al polinomio cubico, por que se podrá
+introducir n valores que serán agregados por el usuario, respetando que al seleccionar sean 4
+valores.
+
+![](https://raw.githubusercontent.com/miguelvmonroy/trayectorias-en-mathlab/master/images/imagen26.PNG)
+
