@@ -10,7 +10,7 @@ solución a estos problemas con la ecuación del polinomio. [2]
 imagen 2(2)
 
 La serie de polinomios como se ve en (2) son funciones que tienen la forma:
-donde los coeficientes _a_ son números reales, y n es un número entero
+donde los coeficientes ![](https://raw.githubusercontent.com/miguelvmonroy/trayectorias-en-mathlab/master/imagen0.PNG) son números reales, y n es un número entero
 positivo, que es el grado n del polinomio; la variable independiente x puede tomar tanto val
 res reales como complejos Xϵ₵ [2].
 
