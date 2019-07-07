@@ -46,10 +46,31 @@ Un polinomio de orden N que pasa a través de N+1 puntos es único. Esto signifi
 independientemente de la fórmula de interpolación, todas las interpolaciónes polinomios que se
 ajustan a los mismos datos son matemáticamente idénticas.
 
-A continuación suponga que dan N+1 puntos como ![](https://raw.githubusercontent.com/miguelvmonroy/trayectorias-en-mathlab/master/images/imagen6.PNG) son las abscisas de los puntos (puntos) dados en orden creciente.
+A continuación suponga que dan N+1 puntos como ![](https://raw.githubusercontent.com/miguelvmonroy/trayectorias-en-mathlab/master/images/imagen6.PNG) donde los ![](https://raw.githubusercontent.com/miguelvmonroy/trayectorias-en-mathlab/master/images/imagen7.PNG)son las abscisas de los puntos (puntos) dados en orden creciente.
 El valor i =0,…,N 
 
+Los espacios entre los puntos son arbitrarios. De acuerdo al polinomio de orden N que pasa a
+través del N+1 puntos se puede escribir en una serie de potencias como donde los ![](https://raw.githubusercontent.com/miguelvmonroy/trayectorias-en-mathlab/master/images/imagen8.PNG)
+ son
+coeficientes. El ajuste de la serie de potencias a los N+1 puntos dados da un sistema de
+ecuaciones lineales:
 
+Aunque los coeficientes ![](https://raw.githubusercontent.com/miguelvmonroy/trayectorias-en-mathlab/master/images/imagen8.PNG)
+ pueden determinarse resolviendo las ecuaciones simultáneas por
+medio de un programa computacional, dicho intento no es deseable por dos razones.
+
+Primera, se requiere un programa que resuelva un conjunto de ecuaciones lineales; y segunda, la solución de la computadora no es tan precisa; por eso hay otros métodos que pueden determinar
+una interpolación polinomio sin resolver las ecuaciones lineales, en este documento se trabajará
+con la interpolación de Lagrange.
+
+En seguida se presenta la fórmula de interpolación de Lagrange de orden N :
+Esta ecuación es equivalente a la serie de potencias, y a su vez a un orden N, lo cual genera
+un polinomio de una magnitud difícil de poder procesar en una computadora.
+
+Por desgracia, la fórmula de interpolación de Lagrange no es adecuada para obtener una forma
+en serie de potencia, ya que es molesto desarrollar la interpolación de Lagrange en una serie de
+potencia. En este trabajo nos enfocaremos al uso de una función polinómica de Lagrange de
+orden cúbico.
 
 
 
