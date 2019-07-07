@@ -80,4 +80,4 @@ mi_interpolación(X,numero_deseado) o mi_interpolación(Y,numero_deseado).
 Ese numero_deseado es controlado por el usuario, ya que puede tener la opción de tener una mala
 calidad o una buena calidad en la ruta.
 
-![](https://raw.githubusercontent.com/miguelvmonroy/trayectorias-en-mathlab/master/images/imagen19.PNG)
+![](https://raw.githubusercontent.com/miguelvmonroy/trayectorias-en-mathlab/master/images/imagen20.PNG)
