@@ -16,16 +16,16 @@
 
 **Anexo A:**
 
-
+![](https://raw.githubusercontent.com/miguelvmonroy/trayectorias-en-mathlab/master/images/imagen27.PNG)
 
 **Anexo B:**
 
-
+![](https://raw.githubusercontent.com/miguelvmonroy/trayectorias-en-mathlab/master/images/imagen28.PNG)
 
 **Anexo C:**
 
-
+![](https://raw.githubusercontent.com/miguelvmonroy/trayectorias-en-mathlab/master/images/imagen29.PNG)
 
 **Anexo D:**
 
-
+![](https://raw.githubusercontent.com/miguelvmonroy/trayectorias-en-mathlab/master/images/imagen30.PNG)
