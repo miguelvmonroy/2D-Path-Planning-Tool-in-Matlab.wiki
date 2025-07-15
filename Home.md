@@ -1,54 +1,5 @@
-Este trabajo se enfoca en el análisis matemático de la interpolación de un polinomio de tercer
-orden de Lagrange, que ayudará a generar una ruta para un vehículo robotico de ruedas
-diferenciales con la finalidad de que el robot pueda seguir una ruta definida por el usuario; Y así poder generar varias rutas para la navegación del vehículo.
+This work focuses on the mathematical analysis of the interpolation of a third-order Lagrange polynomial, which will help generate a path for a differential-wheeled robotic vehicle. This allows the robot to follow a user-defined route, thus enabling the generation of multiple routes for the vehicle's navigation.
 
-Este proyecto ayudará a que en el futuro ya no se generen trayectorias simples “lineales” por
-medio de una funciones lineales, ya que con ellas se obtienen ángulos agudo, recto y obtuso; en
-este trabajo se utilizará un polinomio de 3er orden y obtendremos mayor definición en las curvas
-de la trayectoria, lo que ayudará a rodear con mayor facilidad un objeto y generar una ruta con
-más puntos de precisión de navegación.
-¿Por que no se utiliza un polinomio de orden cuarto? la razón es simple: no se necesita tanto procesamiento computacional.
+This project will help eliminate the need to generate simple "linear" trajectories using linear functions in the future, as they generate acute, right, and obtuse angles. In this work, a third-order polynomial will be used, and we will obtain greater definition in the trajectory curves, which will help navigate around an object more easily and generate a route with more precise navigation points.
 
-Índice:
-
--Capítulo 1 Generalidades del proyecto
-
-1.1 Introducción
-
-1.2 Empresa u organización
-
-1.3 Problemas a resolver
-
- 1.4 Objetivos
-
- 1.4.1 Objetivo general
-
- 1.4.2 Objetivos específicos
-
- 1.5 Justificación
-
--Capítulo 2: Marco teórico
-
- 2.1 Polinomios
-
- 2.2 Interpolación de un polinomio
-
- 2.3 Polinomio cúbicos de lagrange
-
--Capítulo 3 Resultados
-
--Capitulo 4 Conclusiones
-
-Competencias desarrolladas
-
-Bibliografías
-
-Anexos
-
-Anexo A
-
-Anexo B
-
-Anexo C
-
-Anexo D
+Why isn't a fourth-order polynomial used? The reason is simple: it doesn't require as much computational processing.
